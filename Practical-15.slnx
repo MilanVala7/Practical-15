@@ -2,5 +2,6 @@
   <Folder Name="/Solution Items/">
     <File Path=".gitignore" />
   </Folder>
-  <Project Path="Practical-15/Task-1.csproj" />
+  <Project Path="Practical-15/Task-1.csproj" Id="129c4c0c-9f63-48e4-b9e8-f56f1a89b328" />
+  <Project Path="Task-2/Task-2.csproj" Id="e14f6b2c-d902-4466-9498-6f8171d2c24a" />
 </Solution>
